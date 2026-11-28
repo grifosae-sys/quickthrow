@@ -31,7 +31,7 @@ public class QuickThrowClient implements ClientModInitializer {
 
     private void onEndTick(Minecraft mc) {
         LocalPlayer player = mc.player;
-        if (player == null || mc.gameMode == null || mc.screen != null) {
+      if (player == null || mc.gameMode == null) {
             bufferedHand = null;
             return;
         }
